@@ -14,7 +14,7 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'merriweather', Helvetica, sans-serif;
   color: var(--texto);
   background: #fff;
   line-height: 1.5;
@@ -93,6 +93,33 @@ nav li:focus-within>.submenu {
 
 .submenu a:hover {
   background: var(--naranja);
+}
+
+.tiene-sub>a::after {
+  content: " 𖦹"; /*--𓆝pescado pq no*/
+  color: var(--naranja);
+  font-size: 2rem;
+  margin-left: 4px;
+  display: inline-block;
+  transition: transform 0.9s;
+}
+
+.tiene-sub:hover>a::after {
+  transform: rotate(360deg);
+}
+
+/*Submenu dentro de submenu*/
+.tiene-sub1>a::after {
+  content: " 𖦹"; /*--𓆝pescado pq no*/
+  color: var(--azul-oscuro);
+  font-size: 1rem;
+  margin-left: 4px;
+  display: inline-block;
+  transition: transform 0.9s;
+}
+
+.tiene-sub1:hover>a::after {
+  transform: rotate(360deg);
 }
 
 /*Pantallas (solo se muestra la elegida en el menu)*/
@@ -292,6 +319,72 @@ footer a {
   object-fit: cover;
   border-radius: 4px;
   display: block;
+}
+
+/* ===== CUBO 3D ANIMADO ===== */
+.container {
+  position: relative;
+  height: 200px;
+  width: 200px;
+  margin: 70px auto;
+  transform-style: preserve-3d;
+  transform: rotateX(-35deg);
+  animation: animate 6s infinite linear;
+}
+
+@keyframes animate {
+  0% {
+    transform: rotateX(-35deg) rotateY(0deg);
+  }
+
+  100% {
+    transform: rotateX(-35deg) rotateY(360deg);
+  }
+}
+
+.container .cube {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  transform-style: preserve-3d;
+}
+
+.container .cube span {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-image: url(Multimedia/aurorasboreales.gif);
+  background-size: cover;
+  border: solid lightblue 1px;
+  transform: rotateY(calc(90deg * var(--i))) translateZ(100px);
+}
+
+.container .topface {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  /*--background-image: url(Multimedia/gato.gif);*/
+  background-color: black;
+  background-size: cover;
+  transform: rotateX(90deg) translateZ(100px);
+}
+
+.container .shadow {
+  position: absolute;
+  height: 95%;
+  width: 95%;
+  top: 0;
+  left: 0;
+  background: #222;
+  opacity: 0.3;
+  box-shadow: 0 0 40px #222, 0 0 80px #222;
+  transform: rotateX(90deg) translateZ(-100px);
 }
 
 @media (max-width: 700px) {

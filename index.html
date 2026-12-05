@@ -1,152 +1,292 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Digital Soluciones – Prototipo</title>
-<link rel="stylesheet" href="estilos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Soluciones – Prototipo</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<header>
-  <div class="barra">
-    <a class="logo" href="#inicio">Digital <span>Soluciones</span></a>
-    <nav aria-label="Menú principal">
-      <ul>
-        <li><a href="#productos">Productos</a>
-          <div class="submenu">
-            <a href="#productos">Sitio web</a>
-            <a href="#productos">Empresa</a>
-            <a href="#productos">Comercio</a>
+  <header>
+    <div class="barra">
+      <a class="logo" href="#inicio">Digital <span>Soluciones</span></a>
+      <nav aria-label="Menú principal">
+        <ul>
+          <li class="tiene-sub"><a href="#productos">Productos</a>
+            <div class="submenu submenu-grande tiene-sub1">
+              <a href="#productos">Sitio web</a>
+              <a href="#productos">Empresa</a>
+              <a href="#productos">Comercio</a>
+            </div>
+          </li>
+
+          <li class="tiene-sub"><a href="#soluciones">Soluciones</a>
+            <div class="submenu tiene-sub1">
+              <a href="#soluciones">Para pequeñas empresas</a>
+              <a href="#soluciones">Para tiendas</a>
+              <a href="#soluciones">Con inteligencia artificial</a>
+            </div>
+          </li>
+
+          <li class="tiene-sub"><a href="#recursos">Recursos</a>
+            <div class="submenu tiene-sub1">
+              <a href="#recursos">Guías</a>
+              <a href="#recursos">Preguntas frecuentes</a>
+              <a href="#recursos">Artículos</a>
+            </div>
+          </li>
+          <li class="tiene-sub"><a href="#contacto">Contacto</a></li>
+        </ul>
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!--Inicio-->
+    <section id="inicio" class="pantalla">
+      <div class="banner">
+        <h1>Tecnologia para hacer crecer su negocio</h1>
+        <p>Sitios web, soluciones empresariales y servicios.</p>
+        <a class="boton" href="#productos">Ver productos</a>
+
+        <!--Cubo animado-->
+        <div class="container">
+          <div class="topface"></div>
+          <div class="shadow"></div>
+          <div class="cube">
+            <span style="--i:1;"></span>
+            <span style="--i:2;"></span>
+            <span style="--i:3;"></span>
+            <span style="--i:4;"></span>
           </div>
-        </li>
-        <li><a href="#soluciones">Soluciones</a></li>
-        <li><a href="#recursos">Recursos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-  <!--Inicio--> 
-  <section id="inicio" class="pantalla">
-    <div class="banner">
-      <h1>Tecnologia para hacer crecer su negocio</h1>
-      <p>Sitios web, soluciones empresariales y servicios.</p>
-      <a class="boton" href="#productos">Ver productos</a>
-    </div>
-    <h2>Nuestras categorías</h2>
-    <div class="tarjetas">
-      <article class="tarjeta"><img src="Multimedia/dance.gif" alt="ejemplo"><h3>Sitio web</h3><p>Paginas modernas y adaptables a cualquier dispositivo.</p></article>
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Empresa</h3><p>Sistemas para organizar y automatizar su empresa.</p></article>
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Comercio</h3><p>Tiendas en línea con inventario y cobro automatico.</p></article>
-    </div>
-  </section>
-
-  <!--Productos por categoría -->
-  <section id="productos" class="pantalla">
-    <h1>Productos</h1>
-    <h2>Sitio web</h2>
-    <div class="tarjetas">
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Sitio corporativo</h3><p>Presente su empresa en línea.</p><a class="boton azul chico" href="#detalle">Ver detalle</a></article>
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Pagina de aterrizaje</h3><p>Una pagina para una campaña.</p><a class="boton azul chico" href="#detalle">Ver detalle</a></article>
-    </div>
-    <h2>Empresa</h2>
-    <div class="tarjetas">
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Sistema de gestion</h3><p>Controle clientes y procesos.</p><a class="boton azul chico" href="#detalle">Ver detalle</a></article>
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Asistente con IA</h3><p>Atención automatica a clientes.</p><a class="boton azul chico" href="#detalle">Ver detalle</a></article>
-    </div>
-    <h2>Comercio</h2>
-    <div class="tarjetas">
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Tienda en linea</h3><p>Venda sus productos por internet.</p><a class="boton azul chico" href="#detalle">Ver detalle</a></article>
-      <article class="tarjeta"><div class="imagen">Imagen</div><h3>Control de inventario</h3><p>Sepa que tiene en existencia.</p><a class="boton azul chico" href="#detalle">Ver detalle</a></article>
-    </div>
-  </section>
-
-  <!--Detalle de producto-->
-  <section id="detalle" class="pantalla">
-    <p><a href="#productos">&larr; Volver a productos</a></p>
-    <div class="detalle">
-      <div class="imagen grande">Imagen del producto</div>
-      <div>
-        <h1>Tienda en linea</h1>
-        <p>Categoria: Comercio</p>
-        <p>Descripcion del producto. </p>
-        <a class="boton" href="#contacto">Consultar este producto</a>
+        </div>
       </div>
-    </div>
-  </section>
 
-  <!--Soluciones-->
-  <section id="soluciones" class="pantalla">
-    <h1>Soluciones</h1>
-    <div class="tarjetas">
-      <article class="tarjeta"><h3>Para pequeñas empresas</h3><p>Descripcion de Solucion.</p></article>
-      <article class="tarjeta"><h3>Para tiendas</h3><p>Descripcion de Solucion.</p></article>
-      <article class="tarjeta"><h3>Con inteligencia artificial</h3><p>Descripcion de Solucion.</p></article>
-    </div>
-  </section>
+      </div>
+      <h2>Nuestras categorías</h2>
+      <div class="tarjetas">
 
-  <!--Recursos-->
-  <section id="recursos" class="pantalla">
-    <h1>Recursos</h1>
-    <div class="tarjetas">
-      <article class="tarjeta"><h3>Guías</h3><p>Descripcion de recurso.</p></article>
-      <article class="tarjeta"><h3>Preguntas frecuentes</h3><p>Descripcion de recurso.</p></article>
-      <article class="tarjeta"><h3>Artículos</h3><p>Descripcion de recurso.</p></article>
-    </div>
-  </section>
+        <article class="tarjeta"><img src="Multimedia/dance.gif" alt="ejemplo">
+          <h3>Sitio web</h3>
+          <p>Paginas modernas y adaptables a cualquier dispositivo.</p>
+        </article>
 
-  <!--Contacto -->
-  <section id="contacto" class="pantalla">
-    <h1>Contacto</h1>
-    <p>Envíenos su consulta y le responderemos pronto.</p>
-    <form onsubmit="return false">
-      <label for="nombre">Nombre</label><input id="nombre" type="text">
-      <label for="empresa">Empresa</label><input id="empresa" type="text">
-      <label for="correo">Correo</label><input id="correo" type="email">
-      <label for="telefono">Telefono</label><input id="telefono" type="tel">
-      <label for="interes">Interes</label>
-      <select id="interes"><option>Sitio web</option><option>Empresa</option><option>Comercio</option></select>
-      <label for="mensaje">Mensaje</label><textarea id="mensaje"></textarea>
-      <button class="boton" type="button">Enviar consulta</button>
-    </form>
-  </section>
+        <article class="tarjeta">
+          <img src="Multimedia/aurorasboreales.gif" alt="ejemplo">
+          <h3>Empresa</h3>
+          <p>Sistemas para organizar y automatizar su empresa.</p>
+        </article>
 
-  <!--Panel administrativo-->
-  <section id="admin" class="pantalla">
-    <h1>Panel administrativo</h1>
+        <article class="tarjeta">
+          <img src="Multimedia/gato.gif" alt="ejemplo">
+          <h3>Comercio</h3>
+          <p>Tiendas en línea con inventario y cobro automatico.</p>
+        </article>
+      </div>
+    </section>
 
-    <h2>Mensajes recibidos</h2>
-    <select class="filtro" aria-label="Filtrar mensajes"><option>Todos</option><option>Pendientes</option><option>Atendidos</option></select>
-    <div class="tabla-scroll">
-      <table>
-        <tr><th>Fecha y hora</th><th>Cliente</th><th>Interés</th><th>Estado</th><th>Acción</th></tr>
-        <tr><td>13/11/2026 10:15</td><td>Ana Mora</td><td>Comercio</td><td class="pendiente">Pendiente</td><td><button class="boton chico" type="button">Marcar atendido</button></td></tr>
-        <tr><td>12/11/2026 15:40</td><td>Luis Rojas</td><td>Sitio web</td><td class="atendido">Atendido</td><td>—</td></tr>
-        <tr><td>11/11/2026 09:05</td><td>Marta Solís</td><td>Empresa</td><td class="pendiente">Pendiente</td><td><button class="boton chico" type="button">Marcar atendido</button></td></tr>
-      </table>
-    </div>
+    <!--Productos por categoría -->
+    <section id="productos" class="pantalla">
+      <h1>Productos</h1>
+      <h2>Sitio web</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen">Imagen</div>
+          <h3>Sitio corporativo</h3>
+          <p>Presente su empresa en línea.</p><a class="boton azul chico" href="#detalle">Ver detalle</a>
+        </article>
+        <article class="tarjeta">
+          <div class="imagen">Imagen</div>
+          <h3>Pagina de aterrizaje</h3>
+          <p>Una pagina para una campaña.</p><a class="boton azul chico" href="#detalle">Ver detalle</a>
+        </article>
+      </div>
+      <h2>Empresa</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen">Imagen</div>
+          <h3>Sistema de gestion</h3>
+          <p>Controle clientes y procesos.</p><a class="boton azul chico" href="#detalle">Ver detalle</a>
+        </article>
+        <article class="tarjeta">
+          <div class="imagen">Imagen</div>
+          <h3>Asistente con IA</h3>
+          <p>Atención automatica a clientes.</p><a class="boton azul chico" href="#detalle">Ver detalle</a>
+        </article>
+      </div>
+      <h2>Comercio</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="imagen">Imagen</div>
+          <h3>Tienda en linea</h3>
+          <p>Venda sus productos por internet.</p><a class="boton azul chico" href="#detalle">Ver detalle</a>
+        </article>
+        <article class="tarjeta">
+          <div class="imagen">Imagen</div>
+          <h3>Control de inventario</h3>
+          <p>Sepa que tiene en existencia.</p><a class="boton azul chico" href="#detalle">Ver detalle</a>
+        </article>
+      </div>
+    </section>
 
-    <h2>Catalogo de productos</h2>
-    <p><button class="boton azul chico" type="button">Agregar producto</button></p>
-    <div class="tabla-scroll">
-      <table>
-        <tr><th>Nombre</th><th>Categoria</th><th>Acciones</th></tr>
-        <tr><td>Sitio corporativo</td><td>Sitio web</td><td><button class="boton chico" type="button">Editar</button> <button class="boton rojo chico" type="button">Eliminar</button></td></tr>
-        <tr><td>Sistema de gestion</td><td>Empresa</td><td><button class="boton chico" type="button">Editar</button> <button class="boton rojo chico" type="button">Eliminar</button></td></tr>
-        <tr><td>Tienda en linea</td><td>Comercio</td><td><button class="boton chico" type="button">Editar</button> <button class="boton rojo chico" type="button">Eliminar</button></td></tr>
-      </table>
-    </div>
-  </section>
+    <!--Detalle de producto-->
+    <section id="detalle" class="pantalla">
+      <p><a href="#productos">&larr; Volver a productos</a></p>
+      <div class="detalle">
+        <div class="imagen grande">Imagen del producto</div>
+        <div>
+          <h1>Tienda en linea</h1>
+          <p>Categoria: Comercio</p>
+          <p>Descripcion del producto. </p>
+          <a class="boton" href="#contacto">Consultar este producto</a>
+        </div>
+      </div>
+    </section>
 
-</main>
+    <!--Soluciones-->
+    <section id="soluciones" class="pantalla">
+      <h1>Soluciones</h1>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Para pequeñas empresas</h3>
+          <p>Descripcion de Solucion.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Para tiendas</h3>
+          <p>Descripcion de Solucion.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Con inteligencia artificial</h3>
+          <p>Descripcion de Solucion.</p>
+        </article>
+      </div>
+    </section>
 
-<footer>
-  <p> 2026 NovaDigital – Digital Soluciones <br> <a href="#admin">Administrador</a></p>
-</footer>
+    <!--Recursos-->
+    <section id="recursos" class="pantalla">
+      <h1>Recursos</h1>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Guías</h3>
+          <p>Descripcion de recurso.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Preguntas frecuentes</h3>
+          <p>Descripcion de recurso.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Artículos</h3>
+          <p>Descripcion de recurso.</p>
+        </article>
+      </div>
+    </section>
+
+    <!--Contacto -->
+    <section id="contacto" class="pantalla">
+      <h1>Contacto</h1>
+      <p>Envíenos su consulta y le responderemos pronto.</p>
+      <form onsubmit="return false">
+        <label for="nombre">Nombre</label><input id="nombre" type="text">
+        <label for="empresa">Empresa</label><input id="empresa" type="text">
+        <label for="correo">Correo</label><input id="correo" type="email">
+        <label for="telefono">Telefono</label><input id="telefono" type="tel">
+        <label for="interes">Interes</label>
+        <select id="interes">
+          <option>Sitio web</option>
+          <option>Empresa</option>
+          <option>Comercio</option>
+        </select>
+        <label for="mensaje">Mensaje</label><textarea id="mensaje"></textarea>
+        <button class="boton" type="button">Enviar consulta</button>
+      </form>
+    </section>
+
+    <!--Panel administrativo-->
+    <section id="admin" class="pantalla">
+      <h1>Panel administrativo</h1>
+
+      <h2>Mensajes recibidos</h2>
+      <select class="filtro" aria-label="Filtrar mensajes">
+        <option>Todos</option>
+        <option>Pendientes</option>
+        <option>Atendidos</option>
+      </select>
+      <div class="tabla-scroll">
+        <table>
+          <tr>
+            <th>Fecha y hora</th>
+            <th>Cliente</th>
+            <th>Interés</th>
+            <th>Estado</th>
+            <th>Acción</th>
+          </tr>
+          <tr>
+            <td>13/11/2026 10:15</td>
+            <td>Ana Mora</td>
+            <td>Comercio</td>
+            <td class="pendiente">Pendiente</td>
+            <td><button class="boton chico" type="button">Marcar atendido</button></td>
+          </tr>
+          <tr>
+            <td>12/11/2026 15:40</td>
+            <td>Luis Rojas</td>
+            <td>Sitio web</td>
+            <td class="atendido">Atendido</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>11/11/2026 09:05</td>
+            <td>Marta Solís</td>
+            <td>Empresa</td>
+            <td class="pendiente">Pendiente</td>
+            <td><button class="boton chico" type="button">Marcar atendido</button></td>
+          </tr>
+        </table>
+      </div>
+
+      <h2>Catalogo de productos</h2>
+      <p><button class="boton azul chico" type="button">Agregar producto</button></p>
+      <div class="tabla-scroll">
+        <table>
+          <tr>
+            <th>Nombre</th>
+            <th>Categoria</th>
+            <th>Acciones</th>
+          </tr>
+          <tr>
+            <td>Sitio corporativo</td>
+            <td>Sitio web</td>
+            <td><button class="boton chico" type="button">Editar</button> <button class="boton rojo chico"
+                type="button">Eliminar</button></td>
+          </tr>
+          <tr>
+            <td>Sistema de gestion</td>
+            <td>Empresa</td>
+            <td><button class="boton chico" type="button">Editar</button> <button class="boton rojo chico"
+                type="button">Eliminar</button></td>
+          </tr>
+          <tr>
+            <td>Tienda en linea</td>
+            <td>Comercio</td>
+            <td><button class="boton chico" type="button">Editar</button> <button class="boton rojo chico"
+                type="button">Eliminar</button></td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p> 2026 NovaDigital – Digital Soluciones <br> <a href="#admin">Administrador</a></p>
+  </footer>
 
 </body>
+
 </html>
