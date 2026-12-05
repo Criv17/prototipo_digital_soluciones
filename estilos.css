@@ -1,44 +1,50 @@
 :root {
-  --azul: #1b4f9c;
-  --azul-oscuro: #0f2f60;
-  --naranja: #ff8a00;
-  --claro: #eef3fb;
-  --texto: #1c2430;
-  --borde: #c9d5e8;
+  --azul: #144ea5;
+  --azul_oscuro: #0a2d63;
+  --naranja: orange;
+  --claro: #e0e6f0;
+  --texto: black;
+  --borde: #b0bbce;
 }
 
 * {
+  /*padding: 0;*/
   box-sizing: border-box;
   margin: 0;
-  padding: 0;
+  
 }
 
 body {
-  font-family: 'merriweather', Helvetica, sans-serif;
+  /*es el font que usa el sistema*/
+  font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, 
+  "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
   color: var(--texto);
-  background: #fff;
-  line-height: 1.5;
+  
+  line-height: 1.3;
 }
 
 a {
-  color: inherit;
   text-decoration: none;
+  color: inherit;
+  
 }
 
 /*Encabezado y menu*/
 header {
-  background: var(--azul-oscuro);
-  color: #fff;
+  background: var(--azul_oscuro);
+  color: white;
 }
 
-.barra {
+.barraMenu {
   max-width: 1000px;
   margin: 0 auto;
   padding: 0 20px;
+  flex-wrap: wrap;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
+  
 }
 
 .logo {
@@ -95,7 +101,7 @@ nav li:focus-within>.submenu {
   background: var(--naranja);
 }
 
-.tiene-sub>a::after {
+.desplegable>a::after {
   content: " 𖦹"; /*--𓆝pescado pq no*/
   color: var(--naranja);
   font-size: 2rem;
@@ -104,21 +110,21 @@ nav li:focus-within>.submenu {
   transition: transform 0.9s;
 }
 
-.tiene-sub:hover>a::after {
+.desplegable:hover>a::after {
   transform: rotate(360deg);
 }
 
 /*Submenu dentro de submenu*/
-.tiene-sub1>a::after {
+.subnivel>a::after {
   content: " 𖦹"; /*--𓆝pescado pq no*/
-  color: var(--azul-oscuro);
+  color: var(--azul_oscuro);
   font-size: 1rem;
   margin-left: 4px;
   display: inline-block;
   transition: transform 0.9s;
 }
 
-.tiene-sub1:hover>a::after {
+.subnivel:hover>a::after {
   transform: rotate(360deg);
 }
 
@@ -143,7 +149,7 @@ main:not(:has(.pantalla:target)) #inicio {
 
 h1 {
   font-size: 2rem;
-  color: var(--azul-oscuro);
+  color: var(--azul_oscuro);
   margin-bottom: 12px;
 }
 
@@ -177,12 +183,12 @@ p {
   background: #c0392b;
 }
 
-.boton.chico {
+.boton.pequeno {
   padding: 5px 12px;
   font-size: .85rem;
 }
 
-.banner {
+.portada {
   background: var(--azul);
   color: #fff;
   padding: 50px 30px;
@@ -190,11 +196,11 @@ p {
   margin-bottom: 10px;
 }
 
-.banner h1 {
+.portada h1 {
   color: #fff;
 }
 
-.tarjetas {
+.tarjetitas {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 18px;
@@ -208,7 +214,7 @@ p {
 }
 
 .tarjeta h3 {
-  color: var(--azul-oscuro);
+  color: var(--azul_oscuro);
   margin: 10px 0 6px;
   font-size: 1.1rem;
 }
@@ -297,12 +303,12 @@ th {
   margin-bottom: 12px;
 }
 
-.tabla-scroll {
+.marco-tabla {
   overflow-x: auto;
 }
 
 footer {
-  background: var(--azul-oscuro);
+  background: var(--azul_oscuro);
   color: #cfd9ea;
   text-align: center;
   padding: 18px;
@@ -322,17 +328,17 @@ footer a {
 }
 
 /* ===== CUBO 3D ANIMADO ===== */
-.container {
+.escena {
   position: relative;
   height: 200px;
   width: 200px;
   margin: 70px auto;
   transform-style: preserve-3d;
   transform: rotateX(-35deg);
-  animation: animate 6s infinite linear;
+  animation: giro 6s infinite linear;
 }
 
-@keyframes animate {
+@keyframes giro {
   0% {
     transform: rotateX(-35deg) rotateY(0deg);
   }
@@ -342,7 +348,7 @@ footer a {
   }
 }
 
-.container .cube {
+.escena .cubo {
   position: absolute;
   height: 100%;
   width: 100%;
@@ -351,7 +357,7 @@ footer a {
   transform-style: preserve-3d;
 }
 
-.container .cube span {
+.escena .cubo span {
   position: absolute;
   height: 100%;
   width: 100%;
@@ -360,10 +366,10 @@ footer a {
   background-image: url(Multimedia/aurorasboreales.gif);
   background-size: cover;
   border: solid lightblue 1px;
-  transform: rotateY(calc(90deg * var(--i))) translateZ(100px);
+  transform: rotateY(calc(90deg * var(--cara))) translateZ(100px);
 }
 
-.container .topface {
+.escena .tapa {
   position: absolute;
   height: 100%;
   width: 100%;
@@ -375,7 +381,7 @@ footer a {
   transform: rotateX(90deg) translateZ(100px);
 }
 
-.container .shadow {
+.escena .sombra {
   position: absolute;
   height: 95%;
   width: 95%;
@@ -383,7 +389,7 @@ footer a {
   left: 0;
   background: #222;
   opacity: 0.3;
-  box-shadow: 0 0 40px #222, 0 0 80px #222;
+  /*box-sombra: 0 0 40px #222, 0 0 80px #222;*/
   transform: rotateX(90deg) translateZ(-100px);
 }
 
