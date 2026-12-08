@@ -327,7 +327,8 @@ footer a {
   display: block;
 }
 
-/* ===== CUBO 3D ANIMADO ===== */
+
+/*Cubo hecho en tresd_____________________*/
 .escena {
   position: relative;
   height: 200px;
@@ -392,6 +393,55 @@ footer a {
   /*box-sombra: 0 0 40px #222, 0 0 80px #222;*/
   transform: rotateX(90deg) translateZ(-100px);
 }
+
+
+
+/*incio de la creacion del carrusel del istema*/
+.carrusel {
+  overflow: hidden;
+  padding: 20px 0;
+  background: var(--claro);
+  border-radius: 12px;
+}
+
+.recorrido {
+  display: flex;
+  width: max-content;
+  animation: girar 10s linear infinite; /*tempo que dura en dar el recorrido*/
+}
+
+.carrusel a {
+  width: 160px;
+  margin-right: 40px;
+  flex-shrink: 0;
+  text-align: center;
+  font-weight: bold;
+  color: var(--azul-oscuro);
+}
+
+.carrusel img {
+  width: 160px; /*proporcioon de medidas de las iamgenes */
+  height: 160px;
+  object-fit: contain;
+}
+
+.carrusel:hover .recorrido {
+  animation-play-state: paused; /*al poner el mouse sobre este, se pausa para poder ser visto*/
+}
+
+ .carrusel a:hover img { /*algo meramente estetico q hace q se agrande un poco la iamgen*/
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+
+@keyframes girar {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
 
 @media (max-width: 700px) {
   .detalle {
