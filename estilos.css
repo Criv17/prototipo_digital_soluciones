@@ -24,6 +24,7 @@ body {
   line-height: 1.3;
 }
 
+/*los categorizados a heredan el color de donde estan*/
 a {
   text-decoration: none;
   color: inherit;
@@ -36,6 +37,7 @@ header {
   color: white;
 }
 
+/*bara donde esta el menu*/
 .barraMenu {
   max-width: 1000px;
   margin: 0 auto;
@@ -48,55 +50,59 @@ header {
 }
 
 .logo {
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   font-weight: bold;
-  padding: 16px 0;
+  padding: 15px;
 }
 
 .logo span {
   color: var(--naranja);
 }
 
+/*lista del menu*/
 nav ul {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
 }
 
+/*posicion relativa para que el submenu quede bonito*/
 nav li {
   position: relative;
 }
 
+/*es para hacer clock en todo el espacio del menu no solo el texto*/
 nav a {
   display: block;
-  padding: 18px 16px;
+  padding: 20px 18px;
 }
 
-nav a:hover,
-nav a:focus {
+/*Cambia color de fondo al pasar el mouse*/
+nav a:hover{
   background: var(--azul);
 }
 
+/*aparece abajito del menu por el absolute y top 100*/
 .submenu {
   display: none;
   position: absolute;
   top: 100%;
-  left: 0;
   min-width: 170px;
   background: var(--azul);
-  z-index: 10;
   flex-direction: column;
 }
 
-nav li:hover>.submenu,
-nav li:focus-within>.submenu {
+/*muestra el submenu al pasar el mouse*/
+nav li:hover>.submenu{
   display: flex;
 }
 
+/*decorativo solo aumenta el largo del submenu y no se vea tan apretado*/
 .submenu a {
   padding: 12px 16px;
 }
 
+/*al pasar el mouse se ve naranja*/
 .submenu a:hover {
   background: var(--naranja);
 }
@@ -147,10 +153,11 @@ main:not(:has(.pantalla:target)) #inicio {
   display: block;
 }
 
+/*estilos de los titulos*/
 h1 {
-  font-size: 2rem;
+  font-size: 2.4rem;
   color: var(--azul_oscuro);
-  margin-bottom: 12px;
+  margin-bottom: 13px;
 }
 
 h2 {
@@ -163,14 +170,16 @@ p {
   margin-bottom: 12px;
 }
 
+
+/*botones como el de ver producto de la pantalla principal*/
 .boton {
   display: inline-block;
   background: var(--naranja);
-  color: #fff;
+  color: white;
   font-weight: bold;
-  padding: 10px 22px;
+  padding: 10px 22.2px;
   border: 0;
-  border-radius: 4px;
+  border-radius: 90px; /*boton estilo pastillita*/
   font-size: 1rem;
   cursor: pointer;
 }
@@ -180,32 +189,35 @@ p {
 }
 
 .boton.rojo {
-  background: #c0392b;
+  background: #bd3526;
 }
 
 .boton.pequeno {
-  padding: 5px 12px;
+  padding: 5px 12.2px;
   font-size: .85rem;
 }
 
+/*bloque azul del inicio*/
 .portada {
   background: var(--azul);
-  color: #fff;
-  padding: 50px 30px;
+  color: white;
+  padding: 50px 30.2px;
   border-radius: 6px;
   margin-bottom: 10px;
 }
 
 .portada h1 {
-  color: #fff;
+  color: white;
 }
 
+/*dentro del cuadro gris donde metimos las imagenes*/
 .tarjetitas {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 18px;
 }
 
+/*cuadro fris donde pusimos la imagenes*/
 .tarjeta {
   border: 1px solid var(--borde);
   border-radius: 6px;
@@ -213,12 +225,14 @@ p {
   background: var(--claro);
 }
 
+/*estilos de los titulos en las tarjetas grises*/
 .tarjeta h3 {
   color: var(--azul_oscuro);
   margin: 10px 0 6px;
   font-size: 1.1rem;
 }
 
+/*estandarizando las imagenes para que quepan*/
 .imagen {
   background: #b7c8e6;
   height: 120px;
@@ -233,23 +247,23 @@ p {
   height: 260px;
 }
 
+/* Pantalla de detalle de producto son dos columnas iguales imagen grande y texto). */
 .detalle {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px;
+  gap: 30px;
 }
 
-/*Formularios y tablas*/
-form {
-  max-width: 520px;
-}
 
+/*labels en contacto*/
 label {
+ 
   display: block;
   font-weight: bold;
   margin: 12px 0 4px;
 }
 
+/*disenos en la parte de formulario y conbtacto*/
 input,
 select,
 textarea {
@@ -265,9 +279,7 @@ textarea {
   height: 110px;
 }
 
-form .boton {
-  margin-top: 16px;
-}
+
 
 table {
   width: 100%;
@@ -285,31 +297,29 @@ td {
 
 th {
   background: var(--azul);
-  color: #fff;
+  color: white;
 }
 
 .pendiente {
-  color: #b35c00;
+  color: #b45f03;
   font-weight: bold;
 }
 
 .atendido {
-  color: #1e7e34;
+  color: #1c9639;
   font-weight: bold;
 }
 
+/*separacion de lista desplegables y lo demas*/
 .filtro {
   max-width: 220px;
   margin-bottom: 12px;
 }
 
-.marco-tabla {
-  overflow-x: auto;
-}
-
+/*pie de la pagina*/
 footer {
   background: var(--azul_oscuro);
-  color: #cfd9ea;
+  color: #c4cddd;
   text-align: center;
   padding: 18px;
   font-size: .9rem;
@@ -319,6 +329,7 @@ footer a {
   color: var(--naranja);
 }
 
+/*imagenes se vuelven locas sin esto*/
 .tarjeta img {
   width: 100%;
   height: 220px;
